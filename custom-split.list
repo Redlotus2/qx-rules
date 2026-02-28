@@ -17,7 +17,7 @@ HOST-SUFFIX,oaiusercontent.com,Proxy
 
 # ===== Steam =====
 HOST-SUFFIX,steampowered.com,Proxy
-HOST-SIXUFFIX,steamcommunity.com,Proxy
+HOST-SUFFIX,steamcommunity.com,Proxy
 HOST-SUFFIX,steamstatic.com,Proxy
 
 # ===== China Direct =====
