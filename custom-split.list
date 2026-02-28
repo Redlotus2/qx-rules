@@ -1,0 +1,28 @@
+# =========================
+# Telegram / ChatGPT / Steam 走代理
+# 其它全部国内直连
+# =========================
+
+# ===== Telegram =====
+HOST-SUFFIX,telegram.org,Proxy
+HOST-SUFFIX,t.me,Proxy
+IP-CIDR,91.108.4.0/22,Proxy,no-resolve
+IP-CIDR,149.154.160.0/20,Proxy,no-resolve
+
+# ===== ChatGPT =====
+HOST-SUFFIX,openai.com,Proxy
+HOST-SUFFIX,chatgpt.com,Proxy
+HOST-SUFFIX,oaistatic.com,Proxy
+HOST-SUFFIX,oaiusercontent.com,Proxy
+
+# ===== Steam =====
+HOST-SUFFIX,steampowered.com,Proxy
+HOST-SIXUFFIX,steamcommunity.com,Proxy
+HOST-SUFFIX,steamstatic.com,Proxy
+
+# ===== China Direct =====
+GEOIP,cn,DIRECT
+GEOIP,private,DIRECT
+
+# ===== Final =====
+FINAL,DIRECT
